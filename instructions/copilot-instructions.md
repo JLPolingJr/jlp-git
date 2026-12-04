@@ -1,5 +1,5 @@
 ---
-name: jlp-git 
+name: jlp-git
 description: jlp-git Instructions
 applyTo: '**/*.abk,**/*.asm,**/*.cbk,**/*.cob,**/*.jcl,**/*.rex,**/*.sp2,**/*.sp4,**/*.sp6,**/*.sp8,**/*.sql'
 ---
