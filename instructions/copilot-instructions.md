@@ -4,12 +4,12 @@ description: jlp-git Instructions
 applyTo: '**/*.abk,**/*.asm,**/*.cbk,**/*.cob,**/*.jcl,**/*.rex,**/*.sp2,**/*.sp4,**/*.sp6,**/*.sp8,**/*.sql'
 ---
 
-# H1 Heading
-## H2 Heading
-### H3 Heading
-#### H4 Heading
-##### H5 Heading
-###### H6 Heading
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
 
 **Bold**
 *Italic*
